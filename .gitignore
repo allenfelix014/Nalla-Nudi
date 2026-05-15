@@ -1,0 +1,34 @@
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+
+# Gradle
+.gradle/
+build/
+**/build/
+gradle-wrapper.jar
+
+# Local properties (contains your SDK path — never upload this)
+local.properties
+
+# Keystore files (IMPORTANT — never upload your release keystore)
+*.jks
+*.keystore
+key.properties
+
+# Generated files
+gen/
+out/
+
+# Release APK (no need to store in GitHub)
+*.apk
+*.aab
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
